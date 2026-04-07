@@ -224,3 +224,11 @@ Contributions are welcome! Here's how you can contribute:
 
 ## 📄 License
 This project is licensed under the MIT License - see the LICENSE file for details.
+
+---
+
+## Support This Project
+
+If you found this useful, please **star the repo** — it helps others discover it!
+
+[![Star on GitHub](https://img.shields.io/github/stars/MushroomFleet/TV-ShowTracker-Electron?style=social)](https://github.com/MushroomFleet/TV-ShowTracker-Electron)
